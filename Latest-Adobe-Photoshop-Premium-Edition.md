@@ -24,7 +24,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/DzWeThLfZuSRr2cZ1">
+  <a href="https://share.google/431GgupqA0WBvCJj8">
     <img src="https://img.shields.io/badge/Download%20Now-7B1FA2?style=for-the-badge&logo=github&labelColor=1A1A1A&color=7B1FA2" alt="Download" />
   </a>
 </div>
@@ -143,7 +143,7 @@ Open the app — it's already activated. Start editing immediately.
 
 <!-- BUTTON 2 -->
 <div align="center">
-  <a href="https://share.google/DzWeThLfZuSRr2cZ1">
+  <a href="https://share.google/431GgupqA0WBvCJj8">
     <img src="https://img.shields.io/badge/Get%20Started-7B1FA2?style=for-the-badge&logo=github&labelColor=1A1A1A&color=7B1FA2" alt="Download" />
   </a>
 </div>
@@ -245,7 +245,7 @@ Use the standard Windows uninstaller. No system files are permanently modified.
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/DzWeThLfZuSRr2cZ1">
+  <a href="https://share.google/431GgupqA0WBvCJj8">
     <img src="https://img.shields.io/badge/Try%20Now-7B1FA2?style=for-the-badge&logo=github&labelColor=1A1A1A&color=7B1FA2" alt="Download" />
   </a>
 </div>
